@@ -6,10 +6,9 @@ Turn GitLab code changes, merge requests and API specs into **source-grounded, h
 |---|---|
 | **Live app** | `https://<your-app>.vercel.app` ← replace before submission |
 | **API** | `https://<your-api>.onrender.com/docs` ← replace |
-| **Demo video** | `https://drive.google.com/...` ← "Anyone with the link can view" |
-| **Capstone brief** | [AlmaBetter: GitLab AI Content & Documentation Engine](https://almabetter.notion.site/GitLab-AI-Content-Documentation-Engine-38a1a19a561781efb1b3e7f00da7c01c) |
+| **Demo video** | `https://drive.google.com/file/d/1idNtXTCn-h6fHTcCuYR-jFWjjRTIxd_3/view?usp=drivesdk` ← "Anyone with the link can view" |
+| **Capstone brief** | [AlmaBetter: GitLab AI Content & Documentation Engine](http://almabetter.notion.site/GitLab-AI-Content-Documentation-Engine-38a1a19a561781efb1b3e7f00da7c01c) |
 
-![Draft editor with source panel and review](docs/screenshots/draft-review.png)
 
 ## The problem
 
